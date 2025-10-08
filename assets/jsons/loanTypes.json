@@ -1,0 +1,343 @@
+[
+  {
+    "id": "home",
+    "title": "Home Loans",
+    "description": "Purchase your dream home with competitive interest rates and flexible repayment options.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "Up to ₹10 Crores",
+      "interestRate": "8.5% - 12% p.a.",
+      "tenure": "Up to 30 years",
+      "other": [
+        "LTV Ratio: Up to 90%",
+        "Tax Benefits under Section 80C & 24"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "23-65 years",
+      "minimumIncome": "₹20,000/month",
+      "employment": "Minimum 2 years",
+      "creditScore": "700+",
+      "other": [
+        "Property should be approved"
+      ]
+    },
+    "requiredDocuments": [
+      "Identity and Address Proof",
+      "Income Documents (Salary/ITR)",
+      "Bank Statements (6 months)",
+      "Property Documents",
+      "Sale Agreement",
+      "Approved Building Plan",
+      "NOC from Builder",
+      "Property Valuation Report"
+    ]
+  },
+  {
+    "id": "personal",
+    "title": "Personal Loans",
+    "description": "Meet your personal financial needs with instant approval and minimal documentation.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "₹50,000 - ₹40 Lakhs",
+      "interestRate": "10.5% - 24% p.a.",
+      "tenure": "12 months - 5 years",
+      "other": [
+        "Processing Fee: 1-3% of loan amount",
+        "No Collateral Required"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "21-60 years",
+      "minimumIncome": "₹20,000/month",
+      "employment": "Minimum 1 year",
+      "creditScore": "650+",
+      "other": [
+        "Debt-to-Income Ratio: <50%"
+      ]
+    },
+    "requiredDocuments": [
+      "Identity Proof (Aadhaar/PAN/Passport)",
+      "Address Proof (Aadhaar/Utility Bill)",
+      "Income Proof (Salary Slips/ITR)",
+      "Bank Statements (3-6 months)",
+      "Employment Certificate",
+      "PAN Card",
+      "Passport Size Photos"
+    ]
+  },
+  {
+    "id": "business",
+    "title": "Business Loans",
+    "description": "Grow your business with working capital, equipment financing, and expansion loans.",
+    "category": "business",
+    "keyFeatures": {
+      "loanAmount": "₹1 Lakh - ₹5 Crores",
+      "interestRate": "11% - 18% p.a.",
+      "tenure": "12 months - 5 years",
+      "other": [
+        "Collateral/Non-Collateral options",
+        "Quick Processing"
+      ]
+    },
+    "eligibilityCriteria": {
+      "businessAge": "Minimum 2 years",
+      "annualTurnover": "₹40 Lakhs+",
+      "creditScore": "650+",
+      "age": "21-65 years",
+      "other": [
+        "Profit Making Business"
+      ]
+    },
+    "requiredDocuments": [
+      "Business Registration Certificate",
+      "GST Registration",
+      "ITR for last 2-3 years",
+      "Bank Statements (12 months)",
+      "Financial Statements",
+      "Business Plan",
+      "Identity & Address Proof",
+      "Partnership Deed (if applicable)"
+    ]
+  },
+  {
+    "id": "smebusiness",
+    "title": "SME & MSME Loans",
+    "description": "Specialized funding solutions for Small and Medium Enterprises.",
+    "category": "business",
+    "keyFeatures": {
+      "loanAmount": "₹10 Lakhs - ₹10 Crores",
+      "interestRate": "9% - 16% p.a.",
+      "tenure": "Up to 10 years",
+      "other": [
+        "Government Subsidy Schemes",
+        "Priority Sector Lending Benefits"
+      ]
+    },
+    "eligibilityCriteria": {
+      "msmeRegistration": "Required",
+      "businessAge": "Minimum 2 years",
+      "annualTurnover": "Up to ₹250 Crores",
+      "creditScore": "650+",
+      "age": "21-65 years",
+      "other": [
+        "Manufacturing/Service Business"
+      ]
+    },
+    "requiredDocuments": [
+      "MSME Registration Certificate",
+      "GST Registration",
+      "ITR for last 3 years",
+      "Bank Statements (12 months)",
+      "Financial Statements (Audited)",
+      "Project Report/Business Plan",
+      "Identity & Address Proof",
+      "Udyog Aadhaar",
+      "Machinery Quotations"
+    ]
+  },
+  {
+    "id": "nri",
+    "title": "NRI Loans",
+    "description": "Special loan products designed for Non-Resident Indians with attractive terms.",
+    "category": "nri",
+    "keyFeatures": {
+      "loanAmount": "₹25 Lakhs - ₹15 Crores",
+      "interestRate": "8.5% - 12% p.a.",
+      "tenure": "Up to 30 years",
+      "other": [
+        "Property Purchase/Construction",
+        "Repatriation Benefits"
+      ]
+    },
+    "eligibilityCriteria": {
+      "validNriStatus": "Required",
+      "minimumIncome": "$2,000/month",
+      "age": "25-65 years",
+      "creditScore": "700+",
+      "other": [
+        "Stable Employment History"
+      ]
+    },
+    "requiredDocuments": [
+      "Passport with Valid Visa",
+      "Overseas Employment Contract",
+      "Salary Certificate from Employer",
+      "Bank Statements (6 months)",
+      "Income Tax Returns",
+      "Property Documents (if applicable)",
+      "Power of Attorney",
+      "NRE/NRO Account Statements"
+    ]
+  },
+  {
+    "id": "professional",
+    "title": "Professional Loans",
+    "description": "Tailored loans for doctors, CAs, lawyers, and other professionals.",
+    "category": "professional",
+    "keyFeatures": {
+      "loanAmount": "₹25 Lakhs - ₹2 Crores",
+      "interestRate": "9.5% - 15% p.a.",
+      "tenure": "Up to 7 years",
+      "other": [
+        "Professional-specific schemes",
+        "Equipment Finance Options"
+      ]
+    },
+    "eligibilityCriteria": {
+      "qualifiedProfessional": "Doctor/Engineer/CA",
+      "validPracticeLicense": "Required",
+      "minimumPractice": "2 years",
+      "age": "25-65 years",
+      "professionalIncome": "₹50,000+/month",
+      "creditScore": "700+"
+    },
+    "requiredDocuments": [
+      "Professional Degree Certificate",
+      "Practice Registration Certificate",
+      "ITR for last 2-3 years",
+      "Bank Statements (6 months)",
+      "Professional License",
+      "Clinic/Office Lease Agreement",
+      "Identity & Address Proof",
+      "CA Certificate (for income verification)"
+    ]
+  },
+  {
+    "id": "project",
+    "title": "Project Financing",
+    "description": "Large-scale project financing for infrastructure and development projects.",
+    "category": "business",
+    "keyFeatures": {
+      "loanAmount": "₹10 Crores +",
+      "interestRate": "9% - 13% p.a.",
+      "tenure": "10-25 years",
+      "other": [
+        "Infrastructure Projects",
+        "Structured Finance Solutions"
+      ]
+    },
+    "eligibilityCriteria": {
+      "viableProject": "Clear Revenue",
+      "experiencedPromoters": "Required",
+      "equityContribution": "Adequate",
+      "other": [
+        "Environmental Compliance",
+        "Financial Viability"
+      ]
+    },
+    "requiredDocuments": [
+      "Detailed Project Report",
+      "Technical Feasibility Study",
+      "Environmental Clearances",
+      "Land Documents",
+      "Promoter Financial Statements",
+      "Cash Flow Projections",
+      "Consortium Agreement",
+      "Government Approvals"
+    ]
+  },
+  {
+    "id": "construction",
+    "title": "Purchase & Construction Loans",
+    "description": "Finance your commercial and residential property purchase or construction.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "₹25 Lakhs - ₹50 Crores",
+      "interestRate": "8.5% - 14% p.a.",
+      "tenure": "Up to 30 years",
+      "other": [
+        "Stage-wise Disbursement",
+        "Commercial & Residential Options"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "25-70 years",
+      "clearPropertyTitle": "Required",
+      "approvedConstructionPlans": "Required",
+      "minimumIncome": "₹20,000/month",
+      "creditScore": "700+",
+      "other": [
+        "Construction Timeline Defined"
+      ]
+    },
+    "requiredDocuments": [
+      "Property Title Documents",
+      "Approved Building Plans",
+      "Construction Estimates",
+      "Income Proof (ITR/Salary)",
+      "Bank Statements (6 months)",
+      "Identity & Address Proof",
+      "Property Valuation Report",
+      "NOC from Local Authority",
+      "Contractor Agreement"
+    ]
+  },
+  {
+    "id": "vehicle",
+    "title": "Vehicle Loans",
+    "description": "Drive your dream car or bike with our competitive vehicle financing.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "Up to 90% of vehicle cost",
+      "interestRate": "7.5% - 14% p.a.",
+      "tenure": "12 months - 7 years",
+      "other": [
+        "New & Used Vehicle financing",
+        "Minimal Documentation"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "21-65 years",
+      "minimumIncome": "₹20,000/month",
+      "employment": "Minimum 1 year",
+      "creditScore": "600+",
+      "other": [
+        "Valid Driving License"
+      ]
+    },
+    "requiredDocuments": [
+      "Identity and Address Proof",
+      "Income Proof",
+      "Bank Statements (3 months)",
+      "Vehicle Quotation/Invoice",
+      "Insurance Documents",
+      "RC Copy (for used vehicles)",
+      "Form 29 & 30"
+    ]
+  },
+  {
+    "id": "mortgage",
+    "title": "Mortgage Loans",
+    "description": "Leverage your property for immediate funding needs.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "Up to 70% of property value",
+      "interestRate": "9% - 14% p.a.",
+      "tenure": "Up to 20 years",
+      "other": [
+        "Multiple end-use options",
+        "Competitive Interest Rates"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "25-70 years",
+      "clearPropertyTitle": "Required",
+      "minimumIncome": "₹20,000/month",
+      "creditScore": "700+",
+      "other": [
+        "Property value assessment required"
+      ]
+    },
+    "requiredDocuments": [
+      "Property Title Documents",
+      "Property Valuation Report",
+      "Income Proof (ITR/Salary)",
+      "Bank Statements (6 months)",
+      "Identity & Address Proof",
+      "Property Tax Receipts",
+      "Encumbrance Certificate",
+      "Building Approval"
+    ]
+  }
+]
