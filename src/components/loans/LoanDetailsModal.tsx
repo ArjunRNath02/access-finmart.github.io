@@ -7,6 +7,7 @@ import ReactDOM from "react-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Info, CheckSquare, CheckCircle, Star, X } from "lucide-react";
+import { formatLabel } from "@/libs/formatLabel";
 
 export default function LoanDetailsModal({ loan, onNavigate }: any) {
   const [isOpen, setIsOpen] = useState(false);
@@ -58,7 +59,7 @@ export default function LoanDetailsModal({ loan, onNavigate }: any) {
               <ul className="space-y-1">
                 {Object.entries(loan.eligibilityCriteria || {}).map(([k, v]: any) => (
                   <li key={k} className="flex gap-2">
-                    <CheckCircle className="w-4 h-4 text-green-500" /> {k}: {v}
+                    <CheckCircle className="w-4 h-4 text-green-500" /> <strong>{formatLabel(k)}</strong>: {v}
                   </li>
                 ))}
               </ul>
@@ -68,7 +69,7 @@ export default function LoanDetailsModal({ loan, onNavigate }: any) {
               <ul className="space-y-1">
                 {Object.entries(loan.keyFeatures || {}).map(([k, v]: any) => (
                   <li key={k} className="flex gap-2">
-                    <Star className="w-4 h-4 text-yellow-500" /> {k}: {v}
+                    <Star className="w-4 h-4 text-yellow-500" /> <strong>{formatLabel(k)}</strong>: {v}
                   </li>
                 ))}
               </ul>
