@@ -33,20 +33,20 @@ export function PartnerSection() {
   };
 
   return (
-    <section className="py-20">
-      <div className="max-w-7xl mx-auto px-6 lg:px-8">
+    <section className="py-12 sm:py-16"> {/* reduced vertical padding */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <motion.div
-          className="text-center mb-14"
+          className="text-center mb-10 sm:mb-12" // smaller margin
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
           viewport={{ once: true }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900">
             Trusted by India’s Leading Banks
           </h2>
-          <p className="text-gray-500 text-lg mt-3 max-w-2xl mx-auto">
+          <p className="text-gray-500 text-sm sm:text-base mt-2 sm:mt-3 max-w-2xl mx-auto">
             Our partnerships with top banks ensure that you always get
             transparent, reliable, and competitive loan solutions.
           </p>
@@ -54,7 +54,7 @@ export function PartnerSection() {
 
         {/* Partners Grid */}
         <motion.div
-          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-10 gap-y-12 place-items-center"
+          className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-x-6 sm:gap-x-8 gap-y-8 sm:gap-y-10 place-items-center"
           variants={container}
           initial="hidden"
           whileInView="visible"
@@ -65,17 +65,17 @@ export function PartnerSection() {
               key={partner.name}
               variants={item}
               whileHover="hover"
-              className="flex flex-col items-center space-y-3 group"
+              className="flex flex-col items-center space-y-2 sm:space-y-3 group" // smaller spacing
             >
               {/* Logo Badge */}
-              <div className="w-24 h-24 flex items-center justify-center rounded-xl border border-gray-200 bg-gray-50 group-hover:border-blue-500 transition">
-                <span className="text-lg font-bold text-gray-500 group-hover:text-blue-600 transition-colors">
+              <div className="w-16 h-16 sm:w-20 sm:h-20 flex items-center justify-center rounded-lg border border-gray-200 bg-gray-50 group-hover:border-blue-500 transition">
+                <span className="text-sm sm:text-lg font-bold text-gray-500 group-hover:text-blue-600 transition-colors">
                   {partner.logo}
                 </span>
               </div>
 
               {/* Bank Name */}
-              <span className="text-sm font-medium text-gray-700 group-hover:text-blue-600 transition">
+              <span className="text-xs sm:text-sm font-medium text-gray-700 group-hover:text-blue-600 transition">
                 {partner.name}
               </span>
             </motion.div>

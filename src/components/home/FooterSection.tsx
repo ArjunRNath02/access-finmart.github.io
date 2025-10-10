@@ -75,8 +75,8 @@ function FooterComponent({ onNavigate }: FooterProps) {
               <Mail className="w-5 h-5 text-blue-400 shrink-0" />
               <span>
                 sales@accessfinmart.com <br />
-                operations@accessfinmart.com <br />
-                admin@accessfinmart.com
+                shyam@accessfinmart.com <br />
+                hari@accessfinmart.com
               </span>
             </div>
 

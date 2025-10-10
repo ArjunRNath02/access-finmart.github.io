@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body
-        className="antialiased text-gray-900 bg-gradient-to-b from-[#ffffff] via-[#ffffff] to-[#e4e1e1] min-h-screen flex flex-col"
+        className="antialiased text-gray-900 bg-gradient-to-r from-[#f5f0f0] via-[#ffffff] to-[#f5f0f0] min-h-screen flex flex-col"
       >
         <Navbar />
 

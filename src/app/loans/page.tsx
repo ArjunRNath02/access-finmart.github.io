@@ -70,7 +70,7 @@ export default function LoanPage() {
   );
 
   return (
-    <main className="min-h-screen py-16 bg-gradient-to-b from-gray-50 to-white">
+    <main className="min-h-screen py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <header className="text-center mb-16">

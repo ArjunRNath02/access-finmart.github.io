@@ -100,7 +100,7 @@ export default function LoanDetailsModal({ loan, onNavigate }: any) {
         onClick={() => setIsOpen(true)}
         className="text-sm flex items-center gap-1"
       >
-        <Info className="w-4 h-4" /> Details
+        <Info className="w-4 h-4" /> Document Check List
       </Button>
 
       {modalRoot &&

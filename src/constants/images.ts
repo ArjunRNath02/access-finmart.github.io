@@ -1,6 +1,6 @@
 import justDial from "../../assets/images/jd.png";
 import contactImage from "../../assets/images/contactImage.jpeg"
-import banner from "../../assets/images/banner.jpg"
+import banner from "../../assets/images/banner.png"
 import logo from "../../assets/images/logo.png"
 import businessLoan from "../../assets/images/businessLoan.jpg"
 import constructionLoan from "../../assets/images/constructionLoan.jpg"

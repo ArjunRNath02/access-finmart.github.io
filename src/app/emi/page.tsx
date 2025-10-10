@@ -6,7 +6,6 @@ import { useRouter } from "next/navigation";
 import { ResultCards } from "@/components/emi/ResultCard";
 
 
-// Lazy load charts for faster initial paint
 const PieChartSection = dynamic(() => import("@/components/emi/PieChartSection"), { ssr: false });
 const BarChartSection = dynamic(() => import("@/components/emi/BarChartSection"), { ssr: false });
 const LoanTips = dynamic(() => import("@/components/emi/LoanTips"), { ssr: false });
@@ -86,7 +85,7 @@ export default function EMICalculatorPage() {
   );
 
   return (
-    <div className="min-h-screen py-12 bg-gradient-to-b from-gray-50 to-white">
+    <div className="min-h-screen py-12 ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">

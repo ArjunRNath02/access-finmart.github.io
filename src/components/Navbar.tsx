@@ -4,38 +4,46 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
-import { useState } from "react";
+import { useState, useMemo } from "react";
 import Image from "next/image";
 import { images } from "@/constants/images";
+
+const springTransition = { type: "spring" as const, stiffness: 450, damping: 30 };
 
 const Navbar = () => {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
 
-  const links = [
-    { href: "/", label: "Home" },
-    { href: "/loans", label: "Explore Loans" },
-    { href: "/emi", label: "EMI Calculator" },
-    { href: "/contact", label: "Contact" },
-  ];
+  const links = useMemo(
+    () => [
+      { href: "/", label: "Home" },
+      { href: "/loans", label: "Explore Loans" },
+      { href: "/emi", label: "EMI Calculator" },
+      { href: "/contact", label: "Contact" },
+    ],
+    []
+  );
 
   return (
-    <header className="sticky top-0 z-50 w-full backdrop-blur-md">
-      <nav className="w-full flex items-center justify-between px-6 py-3">
+    <header className="sticky top-0 z-50 w-full backdrop-blur-md bg-white/20 supports-[backdrop-filter]:bg-white/20">
+      <nav className="w-full flex items-center justify-between px-4 sm:px-6 py-3 md:py-4">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2 group">
           <Image
             src={images.logo}
-            className="size-12 group-hover:scale-110 transition-transform"
             alt="Logo"
+            width={40}
+            height={40}
+            priority
+            className="h-10 w-auto group-hover:scale-105 transition-transform duration-200"
           />
-          <span className="font-extrabold text-2xl bg-gradient-to-r from-blue-700 via-violet-900 to-blue-700 bg-clip-text text-transparent group-hover:opacity-80">
+          <span className="font-extrabold text-xl sm:text-2xl bg-gradient-to-r from-blue-700 via-violet-900 to-blue-700 bg-clip-text text-transparent group-hover:opacity-85 transition-opacity">
             Access Finmart
           </span>
         </Link>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center gap-4 relative">
+        <div className="hidden md:flex items-center gap-6 relative">
           {links.map((link) => {
             const isActive = pathname === link.href;
             return (
@@ -44,7 +52,7 @@ const Navbar = () => {
                 href={link.href}
                 className={`relative px-4 py-2 rounded-md font-medium transition-colors ${
                   isActive
-                    ? "bg-blue-800 text-gray-200"
+                    ? "text-white"
                     : "text-gray-800 hover:text-blue-700"
                 }`}
               >
@@ -52,7 +60,7 @@ const Navbar = () => {
                   <motion.div
                     layoutId="activeBackground"
                     className="absolute inset-0 rounded-md bg-blue-800"
-                    transition={{ type: "spring", stiffness: 500, damping: 30 }}
+                    transition={springTransition}
                   />
                 )}
                 <span className="relative z-10">{link.label}</span>
@@ -61,75 +69,53 @@ const Navbar = () => {
           })}
         </div>
 
-        {/* Mobile Menu Button */}
+        {/* Mobile Toggle */}
         <button
-          className="md:hidden text-blue-900"
+          aria-label="Toggle menu"
+          className="md:hidden text-blue-900 p-2 rounded-md hover:bg-gray-100 transition"
           onClick={() => setMobileOpen((prev) => !prev)}
         >
-          {mobileOpen ? <X size={28} /> : <Menu size={28} />}
+          {mobileOpen ? <X size={26} /> : <Menu size={26} />}
         </button>
       </nav>
 
-      {/* Mobile Drawer */}
+      {/* Mobile Menu */}
       <AnimatePresence>
         {mobileOpen && (
-          <>
-            {/* Background Overlay */}
-            <motion.div
-              className="fixed inset-0 bg-black/40 backdrop-blur-sm z-40"
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 1 }}
-              exit={{ opacity: 0 }}
-              onClick={() => setMobileOpen(false)}
-            />
-
-            {/* Drawer */}
-            <motion.div
-              initial={{ x: "100%" }}
-              animate={{ x: 0 }}
-              exit={{ x: "100%" }}
-              transition={{ type: "spring", stiffness: 300, damping: 30 }}
-              className="fixed top-0 right-0 h-screen w-4/5 max-w-sm bg-white shadow-2xl z-50 flex flex-col p-6"
-            >
-              {/* Drawer Header */}
-              <div className="flex items-center justify-between mb-8 border-b pb-4">
-                <span className="text-lg font-bold text-blue-900">Menu</span>
-                <button
-                  onClick={() => setMobileOpen(false)}
-                  className="text-gray-600 hover:text-blue-900"
-                >
-                  <X size={28} />
-                </button>
-              </div>
-
-              {/* Drawer Links */}
-              <div className="flex flex-col gap-6">
-                {links.map((link, i) => {
-                  const isActive = pathname === link.href;
-                  return (
-                    <motion.div
-                      key={link.href}
-                      initial={{ opacity: 0, x: 30 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      transition={{ delay: i * 0.1 }}
+          <motion.div
+            key="mobileMenu"
+            initial={{ height: 0, opacity: 0 }}
+            animate={{ height: "auto", opacity: 1 }}
+            exit={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.25, ease: "easeInOut" }}
+            className="md:hidden w-full overflow-hidden bg-white shadow-md border-t border-gray-200"
+          >
+            <div className="flex flex-col px-4 py-4 gap-2">
+              {links.map((link, i) => {
+                const isActive = pathname === link.href;
+                return (
+                  <motion.div
+                    key={link.href}
+                    initial={{ opacity: 0, x: 20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: i * 0.05, type: "spring", stiffness: 300 }}
+                  >
+                    <Link
+                      href={link.href}
+                      onClick={() => setMobileOpen(false)}
+                      className={`block px-4 py-3 rounded-md text-base font-medium transition-colors ${
+                        isActive
+                          ? "bg-blue-800 text-white"
+                          : "text-gray-800 hover:text-blue-700 hover:bg-gray-100"
+                      }`}
                     >
-                      <Link
-                        href={link.href}
-                        className={`relative block px-4 py-2 rounded-md text-lg font-medium ${
-                          isActive
-                            ? "bg-blue-800 text-gray-200"
-                            : "text-gray-800 hover:text-blue-700 hover:bg-blue-100"
-                        }`}
-                        onClick={() => setMobileOpen(false)}
-                      >
-                        {link.label}
-                      </Link>
-                    </motion.div>
-                  );
-                })}
-              </div>
-            </motion.div>
-          </>
+                      {link.label}
+                    </Link>
+                  </motion.div>
+                );
+              })}
+            </div>
+          </motion.div>
         )}
       </AnimatePresence>
     </header>
