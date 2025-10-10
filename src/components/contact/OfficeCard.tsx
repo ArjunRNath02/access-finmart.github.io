@@ -20,14 +20,14 @@ const OfficeCard = memo(({ office }: any) => (
     <Card className="shadow-lg border-none rounded-2xl overflow-hidden hover:scale-[1.015] transition-transform duration-300">
       <div className="relative h-56 md:h-64">
         <Image
-          src={images.corporate}
+          src={images.banner}
           alt={office.title}
           fill
           priority
           sizes="(max-width: 768px) 100vw, 50vw"
           className="object-cover group-hover:scale-105 transition-transform duration-500"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-transparent" />
+        <div className="absolute inset-0 backdrop-blur-[1px] bg-gradient-to-r from-black/80 via-black/40 to-transparent" />
         <div className="absolute bottom-5 left-5 text-white">
           <div className="flex items-center gap-2 mb-1">
             <MapPin className="w-5 h-5 text-blue-400" />
