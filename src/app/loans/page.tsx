@@ -23,7 +23,7 @@ export default function LoanPage() {
   const iconMap: Record<string, any> = {
     home: Home, personal: User, business: Building2, nri: Globe,
     professional: Folder, smebusiness: Factory, project: GraduationCap,
-    construction: Drill, vehicle: Car, mortgage: HousePlus,
+    construction: Drill, vehicle: Car, mortgage: HousePlus, rental: HousePlus
   };
 
   const bannerMap: Record<string, any> = {
@@ -31,7 +31,7 @@ export default function LoanPage() {
     nri: images.nriLoan, professional: images.professionalLoan,
     smebusiness: images.smallBusinessLoan, project: images.projectLoan,
     construction: images.constructionLoan, vehicle: images.vehicleLoan,
-    mortgage: images.homeLoan,
+    mortgage: images.mortgageLoan, rental: images.rentLoan,
   };
 
   const loanTypes = useMemo(

@@ -9,7 +9,7 @@ import { MobileExperienceBadge } from "./MobileExperience";
 
 const stats = [
   { value: "50+", label: "Partner Banks" },
-  { value: "₹100Cr+", label: "Loans Disbursed" },
+  { value: "₹500Cr+", label: "Loans Disbursed" },
   { value: "10K+", label: "Happy Customers" },
 ];
 

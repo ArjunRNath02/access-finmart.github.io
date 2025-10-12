@@ -11,6 +11,8 @@ import professionalLoan from "../../assets/images/professionalLoan.jpg"
 import smallBusinessLoan from "../../assets/images/smallBusinessLoan.jpg"
 import projectLoan from "../../assets/images/projectLoan.jpg"
 import vehicleLoan from "../../assets/images/vehicleLoan.jpg"
+import mortgageLoan from "../../assets/images/mortgageLoan.jpg"
+import rentLoan from "../../assets/images/rentLoan.jpg"
 
 export const images = {
     justDial,
@@ -26,4 +28,6 @@ export const images = {
     smallBusinessLoan,
     projectLoan,
     vehicleLoan,
+    mortgageLoan,
+    rentLoan
 };

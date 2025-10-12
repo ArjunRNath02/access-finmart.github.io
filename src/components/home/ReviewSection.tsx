@@ -48,9 +48,9 @@ export function ReviewSection() {
 
   const metrics = [
     { value: "4.9/5", label: "Average Rating", color: "from-blue-500 to-indigo-500" },
-    { value: "500+", label: "Happy Clients", color: "from-green-500 to-emerald-500" },
+    { value: "10k+", label: "Happy Clients", color: "from-green-500 to-emerald-500" },
     { value: "98%", label: "Success Rate", color: "from-purple-500 to-pink-500" },
-    { value: "₹50+ Cr", label: "Loans Facilitated", color: "from-orange-500 to-amber-500" },
+    { value: "₹500+ Cr", label: "Loans Facilitated", color: "from-orange-500 to-amber-500" },
   ];
 
   const renderStars = (rating: number) =>

@@ -6,7 +6,7 @@
     "category": "personal",
     "keyFeatures": {
       "loanAmount": "Up to ₹10 Crores",
-      "interestRate": "8.5% - 12% p.a.",
+      "interestRate": "7.4% - 12% p.a.",
       "tenure": "Up to 30 years",
       "other": [
         "LTV Ratio: Up to 90%",
@@ -39,7 +39,7 @@
     "description": "Meet your personal financial needs with instant approval and minimal documentation.",
     "category": "personal",
     "keyFeatures": {
-      "loanAmount": "₹50,000 - ₹40 Lakhs",
+      "loanAmount": "₹1 Lakh - ₹40 Lakhs",
       "interestRate": "10.5% - 24% p.a.",
       "tenure": "12 months - 5 years",
       "other": [
@@ -73,7 +73,7 @@
     "category": "business",
     "keyFeatures": {
       "loanAmount": "₹1 Lakh - ₹5 Crores",
-      "interestRate": "11% - 18% p.a.",
+      "interestRate": "10.9% - 18% p.a.",
       "tenure": "12 months - 5 years",
       "other": [
         "Collateral/Non-Collateral options",
@@ -107,8 +107,8 @@
     "category": "business",
     "keyFeatures": {
       "loanAmount": "₹10 Lakhs - ₹10 Crores",
-      "interestRate": "9% - 16% p.a.",
-      "tenure": "Up to 10 years",
+      "interestRate": "8.5% - 16% p.a.",
+      "tenure": "Up to 15 years",
       "other": [
         "Government Subsidy Schemes",
         "Priority Sector Lending Benefits"
@@ -142,8 +142,8 @@
     "description": "Special loan products designed for Non-Resident Indians with attractive terms.",
     "category": "nri",
     "keyFeatures": {
-      "loanAmount": "₹25 Lakhs - ₹15 Crores",
-      "interestRate": "8.5% - 12% p.a.",
+      "loanAmount": "₹10 Lakhs - ₹15 Crores",
+      "interestRate": "7.4% - 12% p.a.",
       "tenure": "Up to 30 years",
       "other": [
         "Property Purchase/Construction",
@@ -176,7 +176,7 @@
     "description": "Tailored loans for doctors, CAs, lawyers, and other professionals.",
     "category": "professional",
     "keyFeatures": {
-      "loanAmount": "₹25 Lakhs - ₹2 Crores",
+      "loanAmount": "₹5 Lakhs - ₹2 Crores",
       "interestRate": "9.5% - 15% p.a.",
       "tenure": "Up to 7 years",
       "other": [
@@ -239,7 +239,7 @@
   },
   {
     "id": "construction",
-    "title": "Purchase & Construction Loans",
+    "title": "Commercial Building (Purchase & Construction Loans)",
     "description": "Finance your commercial and residential property purchase or construction.",
     "category": "personal",
     "keyFeatures": {
@@ -308,7 +308,7 @@
   },
   {
     "id": "mortgage",
-    "title": "Mortgage Loans",
+    "title": "Mortgage Loans (Loan against property)",
     "description": "Leverage your property for immediate funding needs.",
     "category": "personal",
     "keyFeatures": {
@@ -324,6 +324,40 @@
       "age": "25-70 years",
       "clearPropertyTitle": "Required",
       "minimumIncome": "₹20,000/month",
+      "creditScore": "700+",
+      "other": [
+        "Property value assessment required"
+      ]
+    },
+    "requiredDocuments": [
+      "Property Title Documents",
+      "Property Valuation Report",
+      "Income Proof (ITR/Salary)",
+      "Bank Statements (6 months)",
+      "Identity & Address Proof",
+      "Property Tax Receipts",
+      "Encumbrance Certificate",
+      "Building Approval"
+    ]
+  },
+{
+    "id": "rental",
+    "title": "Loan against Rent receivables",
+    "description": "Leverage your commercial property for funding needs.",
+    "category": "personal",
+    "keyFeatures": {
+      "loanAmount": "Up to 95% of rent receivables from commercial building.",
+      "interestRate": "9% - 14% p.a.",
+      "tenure": "Up to agreement period",
+      "other": [
+        "Multiple end-use options",
+        "Competitive Interest Rates"
+      ]
+    },
+    "eligibilityCriteria": {
+      "age": "25-70 years",
+      "clearPropertyTitle": "Required",
+      "minimumIncome": "₹50,000/month",
       "creditScore": "700+",
       "other": [
         "Property value assessment required"
