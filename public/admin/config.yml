@@ -1,0 +1,45 @@
+# ───────────────────────────────────────────────────────────────
+# Decap CMS configuration for the Access Finmart blog.
+#
+# BEFORE GOING LIVE, change ONE thing:
+#   base_url → the live address of the site (no trailing slash)
+# ───────────────────────────────────────────────────────────────
+backend:
+  name: github
+  repo: ArjunRNath02/access-finmart.github.io
+  branch: main
+  base_url: https://REPLACE-WITH-YOUR-LIVE-DOMAIN
+  auth_endpoint: api/auth
+
+# Only active when you run `npx decap-server` on your own computer.
+# Lets you test the admin locally without any GitHub login.
+local_backend: true
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: blog
+    label: Blog Posts
+    label_singular: Blog Post
+    folder: content/blog
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{slug}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    fields:
+      - { label: Title, name: title, widget: string }
+      - { label: Publish Date, name: date, widget: datetime }
+      - label: Short Summary
+        name: description
+        widget: text
+        hint: Shown on the blog list page and in Google results (1–2 sentences).
+      - { label: Cover Image, name: image, widget: image, required: false }
+      - label: Draft
+        name: draft
+        widget: boolean
+        default: false
+        hint: Turn ON to save without showing it on the website.
+      - { label: Body, name: body, widget: markdown }

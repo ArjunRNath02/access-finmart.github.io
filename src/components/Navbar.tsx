@@ -19,6 +19,7 @@ const Navbar = () => {
       { href: "/", label: "Home" },
       { href: "/loans", label: "Explore Loans" },
       { href: "/emi", label: "EMI Calculator" },
+      { href: "/blog", label: "Blog" },
       { href: "/contact", label: "Contact" },
     ],
     []
