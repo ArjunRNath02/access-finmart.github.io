@@ -1,0 +1,80 @@
+# ───────────────────────────────────────────────────────────────
+# Decap CMS configuration for the Access Finmart blog.
+#
+# BEFORE GOING LIVE, change ONE thing:
+#   base_url → the live address of the site (no trailing slash)
+# ───────────────────────────────────────────────────────────────
+backend:
+  name: github
+  repo: ArjunRNath02/access-finmart.github.io
+  branch: main
+  base_url: https://accessfinmart.com/
+  auth_endpoint: api/auth
+
+# Only active when you run `npx decap-server` on your own computer.
+# Lets you test the admin locally without any GitHub login.
+local_backend: true
+
+locale: en
+site_url: https://accessfinmart.com/
+display_url: https://accessfinmart.com/
+logo_url: /admin/logo.png
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: blog
+    label: Blog Posts
+    label_singular: Blog Post
+    description: Articles shown on the website's Blog page.
+    folder: content/blog
+    create: true
+    extension: md
+    format: frontmatter
+    slug: "{{slug}}"
+    summary: "{{title}} — {{date}}"
+    sortable_fields: ["date", "title"]
+    editor:
+      preview: true
+    fields:
+      - label: Title
+        name: title
+        widget: string
+        hint: Keep it clear and under 70 characters.
+      - label: Publish Date
+        name: date
+        widget: datetime
+        hint: The date shown on the article. Newest articles appear first on the website.
+      - label: Short Summary
+        name: description
+        widget: text
+        hint: 1–2 sentences shown on the blog page and in Google results (max 200 characters).
+        pattern:
+          ['^[\s\S]{0,200}$', "Please keep the summary under 200 characters."]
+      - label: Cover Image
+        name: image
+        widget: image
+        required: false
+        hint: Best size is a wide banner, about 960 × 360 pixels. Posts without one show a plain blue block.
+      - label: Draft
+        name: draft
+        widget: boolean
+        default: false
+        hint: Turn ON to save without showing it on the website.
+      - label: Body
+        name: body
+        widget: markdown
+        modes: [rich_text]
+        buttons:
+          [
+            bold,
+            italic,
+            link,
+            heading-two,
+            heading-three,
+            quote,
+            bulleted-list,
+            numbered-list,
+          ]
+        editor_components: [image]
