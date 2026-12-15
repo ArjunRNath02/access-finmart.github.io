@@ -1,13 +1,37 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
-    <title>Access Finmart – Content Manager</title>
-    <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
-  </head>
-  <body>
-    <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
-  </body>
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Access Finmart – Content Manager</title>
+  <link href="/admin/config.yml" type="text/yaml" rel="cms-config-url" />
+</head>
+
+<body>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    // Make the preview pane look like the website
+    CMS.registerPreviewStyle("/admin/preview.css");
+
+    var PostPreview = createClass({
+      render: function () {
+        var entry = this.props.entry;
+        var image = entry.getIn(["data", "image"]);
+        var imageSrc = image ? this.props.getAsset(image).toString() : null;
+        return h(
+          "article",
+          { className: "post" },
+          h("h1", {}, entry.getIn(["data", "title"])),
+          imageSrc ? h("img", { src: imageSrc, className: "cover" }) : null,
+          h("div", { className: "body" }, this.props.widgetFor("body"))
+        );
+      },
+    });
+
+    CMS.registerPreviewTemplate("blog", PostPreview);
+  </script>
+</body>
+
 </html>
