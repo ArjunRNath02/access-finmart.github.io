@@ -107,7 +107,7 @@ export default function BlogPage() {
             </h2>
 
             <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-slate-500">
-              We're working on useful financial guides and
+              We&apos;re working on useful financial guides and
               insights to help you make better financial decisions.
               Check back soon!
             </p>
@@ -372,7 +372,7 @@ export default function BlogPage() {
             <div className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-2">
               <span className="h-2 w-2 rounded-full bg-yellow-400" />
               <span className="text-xs font-semibold uppercase tracking-widest text-blue-100">
-                We're here to help
+                We&apos;re here to help
               </span>
             </div>
 
