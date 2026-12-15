@@ -4,7 +4,7 @@ date: 2026-11-25T22:31:00.000+05:30
 description: "EMI depends on three things: loan amount, interest rate and
   tenure. See how a longer tenure lowers your EMI but raises the total interest
   you pay."
-image: /uploads/banner.png
+image: ""
 draft: false
 ---
 Your EMI (Equated Monthly Instalment) is the fixed amount you pay every month until the loan is closed. Three things decide it:
