@@ -17,6 +17,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Access Finmart",
   description: "A new generation loan access method",
+  other: {
+    "business-profile-verification":
+      "kgXnAwQssBprX0SLb7edAU74LFTI-aCRFC-KEneK_TU",
+  },
 };
 
 export default function RootLayout({
