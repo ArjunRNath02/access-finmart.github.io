@@ -42,6 +42,12 @@ collections:
         name: title
         widget: string
         hint: Keep it clear and under 70 characters.
+      - label: Web Address (optional)
+        name: permalink
+        widget: string
+        required: false
+        hint: "English only, e.g. msme-business-loan-kerala. Leave blank to use the title."
+        pattern: ['^[a-z0-9-]*$', "Use small English letters, numbers and hyphens only."]
       - label: Publish Date
         name: date
         widget: datetime
@@ -65,16 +71,18 @@ collections:
       - label: Body
         name: body
         widget: markdown
-        modes: [rich_text]
+        modes: [rich_text, raw]
         buttons:
           [
             bold,
             italic,
+            code,
             link,
             heading-two,
             heading-three,
+            heading-four,
             quote,
             bulleted-list,
             numbered-list,
           ]
-        editor_components: [image]
+        editor_components: [image, callout, button]

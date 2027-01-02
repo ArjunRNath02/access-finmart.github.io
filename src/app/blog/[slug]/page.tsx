@@ -2,7 +2,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import ReactMarkdown from "react-markdown";
+import type { ComponentProps } from "react";
+import ReactMarkdown, { type ExtraProps } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { getAllPosts, getPost, formatDate } from "@/libs/blog";
 import ReadingProgress from "@/components/blogs/ReadingProgress";
@@ -35,6 +36,35 @@ export async function generateMetadata({
       images: post.image ? [post.image] : undefined,
     },
   };
+}
+
+// Renders the editor's "Highlight box" and "Link button" blocks.
+function Block({ children, node, ...props }: ComponentProps<"pre"> & ExtraProps) {
+  const code = node?.children[0];
+  if (code?.type === "element") {
+    const type = String(code.properties.className ?? "");
+    const text = code.children[0]?.type === "text" ? code.children[0].value.trim() : "";
+    if (type === "language-callout") {
+      return (
+        <div className="not-prose my-8 whitespace-pre-line rounded-xl border-l-4 border-amber-500 bg-amber-50 px-6 py-4 leading-8 text-slate-800">
+          {text}
+        </div>
+      );
+    }
+    if (type === "language-button") {
+      const [label, url = ""] = text.split("\n");
+      if (/^(https?:\/\/|\/|tel:|mailto:)/.test(url.trim())) {
+        return (
+          <p className="not-prose my-8">
+            <a href={url.trim()} className="inline-block rounded-lg bg-blue-950 px-6 py-3 text-sm font-bold text-white hover:bg-blue-800">
+              {label}
+            </a>
+          </p>
+        );
+      }
+    }
+  }
+  return <pre {...props}>{children}</pre>;
 }
 
 export default async function BlogPostPage({
@@ -180,7 +210,7 @@ export default async function BlogPostPage({
               prose-table:rounded-lg
               prose-code:text-blue-800
             ">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>
+              <ReactMarkdown remarkPlugins={[remarkGfm]} components={{ pre: Block }}>
                 {post.content}
               </ReactMarkdown>
             </div>

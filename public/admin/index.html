@@ -15,6 +15,29 @@
     // Make the preview pane look like the website
     CMS.registerPreviewStyle("/admin/preview.css");
 
+    CMS.registerEditorComponent({
+      id: "callout",
+      label: "Highlight box",
+      fields: [{ name: "text", label: "Text", widget: "text" }],
+      pattern: /^```callout\n([\s\S]*?)\n```$/m,
+      fromBlock: function (m) { return { text: m[1] }; },
+      toBlock: function (d) { return "```callout\n" + (d.text || "") + "\n```"; },
+      toPreview: function (d) { return h("div", { className: "callout" }, d.text); },
+    });
+
+    CMS.registerEditorComponent({
+      id: "button",
+      label: "Link button",
+      fields: [
+        { name: "label", label: "Button text", widget: "string" },
+        { name: "url", label: "Link (URL)", widget: "string" },
+      ],
+      pattern: /^```button\n(.*)\n(.*)\n```$/m,
+      fromBlock: function (m) { return { label: m[1], url: m[2] }; },
+      toBlock: function (d) { return "```button\n" + (d.label || "") + "\n" + (d.url || "") + "\n```"; },
+      toPreview: function (d) { return h("span", { className: "link-button" }, d.label); },
+    });
+
     var PostPreview = createClass({
       render: function () {
         var entry = this.props.entry;
