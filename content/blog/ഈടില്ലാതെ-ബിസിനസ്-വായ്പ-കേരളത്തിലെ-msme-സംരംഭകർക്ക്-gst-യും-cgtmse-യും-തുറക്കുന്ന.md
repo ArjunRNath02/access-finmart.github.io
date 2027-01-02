@@ -6,7 +6,7 @@ description: വസ്തു ഈട് നൽകാതെ തന്നെ പ്
   വായ്പയും കണ്ടെത്താൻ RBI-യുടെ ₹20 ലക്ഷം നിയമവും CGTMSE-യുടെ ₹10 കോടി ഗ്യാരന്റി
   പരിധിയും കേരളത്തിലെ സംരംഭകർക്ക് എങ്ങനെ പ്രയോജനപ്പെടുത്താം?
 image: /uploads/blog_image_2.png
-draft: true
+draft: false
 ---
 
 
@@ -146,15 +146,26 @@ GST വിൽപ്പനയും ബാങ്ക് അക്കൗണ്ട�
 
 ## സ്രോതസ്സുകൾ
 
-1.   [RBI Notification RBI/2025-26/206 — Lending to MSME Sector (Amendment) Directions, 2026](https://m.rbi.org.in/Scripts/NotificationUser.aspx?Id=13290&Mode=0)
+1. [RBI Notification RBI/2025-26/206 — Lending to MSME Sector (Amendment) Directions, 2026](https://m.rbi.org.in/Scripts/NotificationUser.aspx?Id=13290&Mode=0)
 
-    (Access Date: Jan 1, 2027)
-2.   [PIB Delhi — Ministry of MSME Credit Initiatives (CGTMSE ₹10 Cr ceiling)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2199257&reg=3&lang=1)
+```
+(Access Date: Jan 1, 2027)
+```
 
-    (Access Date: Jan 1, 2027)
-3.   [SIDBI — CGTMSE Scheme: Eligibility & ₹10 Crore Limit](https://www.sidbi.in/blog/cgtmse-scheme-explained)
+2. [PIB Delhi — Ministry of MSME Credit Initiatives (CGTMSE ₹10 Cr ceiling)](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2199257&reg=3&lang=1)
 
-    (Access Date: Jan 1, 2027)
-4.   [SIDBI — MSME Loan Eligibility & Documents Checklist](https://www.sidbi.in/blog/msme-loan-eligibility-documents-checklist)
+```
+(Access Date: Jan 1, 2027)
+```
 
-    (Access Date: Jan 1, 2027)
+3. [SIDBI — CGTMSE Scheme: Eligibility & ₹10 Crore Limit](https://www.sidbi.in/blog/cgtmse-scheme-explained)
+
+```
+(Access Date: Jan 1, 2027)
+```
+
+4. [SIDBI — MSME Loan Eligibility & Documents Checklist](https://www.sidbi.in/blog/msme-loan-eligibility-documents-checklist)
+
+```
+(Access Date: Jan 1, 2027)
+```
