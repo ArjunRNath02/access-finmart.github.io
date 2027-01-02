@@ -19,13 +19,20 @@ function toISO(value: unknown): string {
 }
 
 function readPost(file: string): BlogPost | null {
-  const slug = file.replace(/\.md$/, "");
+  const fileName = file.replace(/\.md$/, "");
   const raw = fs.readFileSync(path.join(BLOG_DIR, file), "utf8");
   const { data, content } = matter(raw);
   if (data.draft === true) return null;
+  // Optional web address from the editor; falls back to the file name.
+  const custom = String(data.permalink ?? "")
+    .trim()
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
+  const slug = custom || fileName;
   return {
     slug,
-    title: String(data.title ?? slug),
+    title: String(data.title ?? fileName),
     date: toISO(data.date),
     description: String(data.description ?? ""),
     image: data.image ? String(data.image) : undefined,

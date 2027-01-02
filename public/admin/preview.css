@@ -54,3 +54,20 @@ body {
     padding-left: 1em;
     color: #475569;
 }
+
+.callout {
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+    padding: 12px 20px;
+    white-space: pre-line;
+}
+
+.link-button {
+    display: inline-block;
+    background: #172554;
+    color: #fff;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 700;
+}
